@@ -1,0 +1,45 @@
+format = 2
+id = "black_gsxr"
+nom = "Black GSX-R"
+version = "1"
+auteurs = []
+description = "Livrée unie, noire par défaut, pour les cinq Suzuki GSX-R1000R."
+icone = "icone.png"
+banniere = "banniere.png"
+teste_en_jeu = true
+dependances = []
+incompatibles = ["gsxr_noir", "texture_gsxr_rouge"]
+
+[dll]
+ajoutees = []
+modifiees = []
+
+[options.couleur]
+type = "texte"
+defaut = "141414"
+description = "Couleur du carénage, RRGGBB en hexadécimal (141414 : noir qui garde les reflets)."
+
+[options.szk001]
+type = "booleen"
+defaut = true
+description = "SZK001, Michael Dunlop"
+
+[options.szk002]
+type = "booleen"
+defaut = true
+description = "SZK002, Shaun Anderson"
+
+[options.szk003]
+type = "booleen"
+defaut = true
+description = "SZK003, Forest Dunn"
+
+[options.szk004]
+type = "booleen"
+defaut = true
+description = "SZK004, Shaun Anderson (2023)"
+
+[options.szk005]
+type = "booleen"
+defaut = true
+description = "SZK005, Michael Evans (2023)"
